@@ -1,0 +1,5 @@
+Nov 22 09:10:15 server sshd[1201]: Failed password for invalid user admin from 192.168.1.50 port 45120 ssh2
+Nov 22 09:11:03 server sshd[1202]: Failed password for rabi from 192.168.1.50 port 45122 ssh2
+Nov 22 09:12:18 server sshd[1203]: Accepted password for rabi from 192.168.1.25 port 45130 ssh2
+Nov 22 09:13:40 server sshd[1204]: Failed password for root from 203.0.113.45 port 45140 ssh2
+Nov 22 09:14:05 server sshd[1205]: Accepted password for rabi from 192.168.1.25 port 45145 ssh2
